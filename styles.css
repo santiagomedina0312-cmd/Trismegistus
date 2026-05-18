@@ -1,0 +1,160 @@
+header h1{
+
+    color: #0aa590;
+    font-size: 60px;
+    text-align: center;
+    letter-spacing: 10px;
+    text-shadow: 5px 5px 15px;
+    margin: 0;
+}
+a{
+        color: #0aa590;
+        padding: 8px 15px; 
+        text-decoration: none;
+        border-radius: 5px;
+
+}
+
+body{
+    background-color: black;
+    margin: 20px;
+
+
+}
+p{  
+    color: #0aa590;
+    padding: 3px;
+
+}
+li{
+    color: #0aa590;;
+}
+
+h2{
+    color: #0aa590;
+}
+
+#Corpus_Hermeticum{
+
+    width:333px;
+    height:442px;
+    border-radius: 10%;
+}
+#El_Kybalion{ 
+
+    width: 333px;
+    height: 442px;
+    border-radius: 10%;
+}
+
+#Tabla_de_Esmeralda{
+
+    width: 333px;
+    height: 442px;
+    border-radius: 10%;
+}
+.caja{
+    border-color: crimson;
+    border: 1px solid crimson;
+    border-radius: 3px;
+}
+
+
+.item-libro{
+    background-color: rgb(49, 45, 94);
+    color: rgb(46, 41, 44);
+    width: 350px;
+    height: 600; 
+    border: 3px solid black;
+    border-radius: 33px;
+    padding: 20px;
+    padding-top: 5px;
+    margin: 10px; 
+    text-align: center;
+    display: inline-block;
+    vertical-align: top; 
+    vertical-align: sub;
+
+}
+
+.item-libro img{
+    width: 100%;
+    max-width: 300px;
+    border: 3px solid black;
+    border-radius: 1px;
+}
+.caja_imagenes{
+    padding: 50px;
+    background-color: rgb(0, 0, 0);
+    text-align: center;
+    border-color: crimson;
+    border: 1px solid crimson;
+    border-radius: 3px;
+    padding: 25px;
+    margin-top: 30px;
+    gap: 15px;
+}
+
+.item-libro h2 {
+    color: #0aa590;
+    margin-bottom: 10px;
+}
+
+.item-libro p {
+    color: #0aa590;
+    margin-bottom: 20px;
+}
+
+.hero{
+
+    min-height: 2px;
+
+    background-repeat: no-repeat;
+}
+
+header img{
+
+    border-radius: 400px;
+    height: 60px;
+    width: 60px;
+    box-shadow: 5px 5px 10px;
+    border: black solid;
+    color: rgb(255, 255, 255);
+}
+nav ul{
+
+    display: flex;
+    gap: 35px;
+    list-style: none; 
+    padding: 20px;
+}
+
+nav ul li a{
+
+    text-decoration: none;
+    font-size: 20px;
+}
+footer{
+    background-color: rgb(0, 0, 0);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 40px;
+}
+
+header{
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    box-shadow: 0px 8px 333px rgba(165, 10, 10, 0.3);
+}
+
+.header-titulos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;  /* Centra horizontalmente el p respecto al h1 */
+    text-align: center;    /* Asegura el centrado del texto interno */
+}
