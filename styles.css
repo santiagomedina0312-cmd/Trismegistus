@@ -155,6 +155,6 @@ header{
 .header-titulos {
     display: flex;
     flex-direction: column;
-    align-items: center;  /* Centra horizontalmente el p respecto al h1 */
-    text-align: center;    /* Asegura el centrado del texto interno */
+    align-items: center;  
+    text-align: center;    
 }
